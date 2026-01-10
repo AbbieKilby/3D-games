@@ -59,6 +59,8 @@ public class ItemCollection : MonoBehaviour
                 }
             }
         }
+
+
     }
 
     private void OnTriggerEnter(Collider other)
